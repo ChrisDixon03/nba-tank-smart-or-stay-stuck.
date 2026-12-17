@@ -1,0 +1,12 @@
+check,value
+R-squared,0.9213263392113709
+Largest VIF,1.3147104140506305
+Breusch-Pagan p (unequal spread),0.3444568440579011
+Shapiro-Wilk p (normal residuals),0.4996969318104438
+Residual skew,-0.12067734591981855
+Residual excess kurtosis,-0.19285386237619218
+Squared terms: joint p (curvature),0.004138563934120946
+Squared terms: extra R-squared,0.004506489796042401
+Same-franchise consecutive-season residual correlation,0.21578869124973288
+Largest Cook's distance,0.04141190133482502
+Rows with Cook's distance above 4/n,25.0

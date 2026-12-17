@@ -1,0 +1,16 @@
+{
+  "python": "3.13.18",
+  "pandas": "3.0.6",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "statsmodels": "0.15.0",
+  "scikit-learn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "random_seed": 20101026,
+  "bootstrap_resamples": 2000,
+  "raw_files_present": false,
+  "input_sha256": {
+    "regular_season_clean.csv": "791579b16861ff7b7e6c9e313e9118452621af41d38b1c5ca7a34ea6848d443a",
+    "playoffs_clean.csv": "1b6d4ae088c3cfe533d8f7fa2d9858b5094d90639929e50c5b61f71ab0bdd238"
+  }
+}

@@ -1,0 +1,6 @@
+Put the two raw CSV files here:
+  regular_season_totals_2010_2024.csv
+  play_off_totals_2010_2024.csv
+
+Source: NBA-Data-2010-2024 by NocturneBear (MIT licence)
+https://github.com/NocturneBear/NBA-Data-2010-2024

@@ -1,0 +1,7 @@
+sample,specification,n,difference,ci_low,ci_high,p_value
+all seasons,"season effects, SEs clustered by franchise",420,0.24029281132317268,0.22229949804086285,0.2582861246054825,3.0518855572792534e-22
+all seasons,"season effects, SEs clustered by franchise and season",420,0.24029281132317268,0.22753277208790929,0.25305285055843607,4.307511765648059e-15
+all seasons,"season effects, franchise bootstrap interval",420,0.24029281132317243,0.22378874402379215,0.2575840021828971,
+full-length seasons only,"season effects, SEs clustered by franchise",330,0.23891132580156998,0.21697272350616245,0.26084992809697755,8.713357597205159e-20
+full-length seasons only,"season effects, SEs clustered by franchise and season",330,0.23891132580156998,0.22118312918008393,0.25663952242305604,3.926445107450749e-11
+full-length seasons only,"season effects, franchise bootstrap interval",330,0.23891132580156973,0.21908043712049566,0.26013460663376864,

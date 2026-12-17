@@ -1,0 +1,18 @@
+[PASS] regular season: no repeated GAME_ID + TEAM_ID after cleaning
+[PASS] regular season: every game has exactly one winner and one loser
+[PASS] playoffs: no repeated GAME_ID + TEAM_ID after cleaning
+[PASS] playoffs: every game has exactly one winner and one loser
+[PASS] 30 franchises in every season
+[PASS] 16 playoff qualifiers in every season
+[PASS] every playoff team is found in that season's regular season (matched on TEAM_ID)
+[PASS] league wins equal league losses in every season
+[PASS] 2023-24 is never a predictor season
+[PASS] number of pairs = 30 franchises x (seasons - 1)  (390 vs 390)
+[PASS] each pair links season t to season t+1
+[PASS] next_made_playoffs equals the same TEAM_ID's result one season later
+[PASS] Four Factors and win_pct match a direct recalculation  (largest gap 9.7e-17)
+[PASS] RQ2 coefficients match a numpy least-squares refit  (largest gap 6.4e-16)
+[PASS] RQ1 gap equals a direct within-season calculation
+[PASS] RQ3: scrambling not-yet-known outcomes leaves every forecast unchanged (no leakage)  (8 forecast seasons tested)
+[PASS] RQ3 accuracy, Brier and log loss match a hand calculation from the saved forecasts
+[PASS] RQ4 five-season playoff outcomes and shares match a plain recount (full follow-up only)  (85 team-seasons)
